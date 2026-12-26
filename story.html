@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>قصة الأسد والفيل — كرتون 3D</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #fef3c7 0%, #e0f2fe 50%, #fce7f3 100%);
+      min-height: 100vh;
+    }
+  </style>
+</head>
+<body class="text-slate-800 p-4 sm:p-6 flex flex-col items-center justify-center">
+  <div class="max-w-3xl w-full bg-white/90 backdrop-blur rounded-3xl p-4 sm:p-6 shadow-xl border border-white flex flex-col gap-4">
+    <div class="flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <span class="text-3xl">🎬</span>
+        <div>
+          <h1 class="text-xl sm:text-2xl font-black text-slate-900">قصة الأسد والفيل</h1>
+          <p class="text-xs sm:text-sm text-slate-500 font-medium">كرتون 3D بصوت عربي وأصوات حيوانات حقيقية</p>
+        </div>
+      </div>
+      <a href="./index.html" class="px-4 py-2 rounded-2xl bg-slate-100 hover:bg-slate-200 font-bold text-sm text-slate-700 transition">
+        🏠 الرئيسية
+      </a>
+    </div>
+
+    <div class="rounded-2xl overflow-hidden bg-black shadow-lg aspect-video">
+      <video controls playsinline preload="metadata" class="w-full h-full">
+        <source src="./lion_and_elephant_story.mp4" type="video/mp4" />
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <p class="text-xs sm:text-sm text-slate-600 font-medium">
+        اضغط على علامة التشغيل ▶️ للاستمتاع بالقصة مع ابنك!
+      </p>
+      <a href="./lion_and_elephant_story.mp4" download="قصة_الأسد_والفيل.mp4" class="px-5 py-2.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-900 font-black text-sm shadow transition">
+        ⬇️ تحميل الفيديو (MP4)
+      </a>
+    </div>
+  </div>
+</body>
+</html>
